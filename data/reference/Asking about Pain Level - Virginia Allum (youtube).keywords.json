@@ -1,0 +1,25 @@
+{
+  "domain": "clinical-triage",
+  "keywords": [
+    { "term": "pain", "type": "token", "aliases": ["painful"] },
+
+    { "term": "lower back", "type": "phrase", "aliases": ["back pain"] },
+    { "term": "base of the spine", "type": "phrase", "aliases": ["spine"] },
+
+    { "term": "bike accident", "type": "phrase", "aliases": ["accident"] },
+    { "term": "right hip", "type": "phrase", "aliases": ["hip"] },
+
+    { "term": "dull ache", "type": "phrase", "aliases": ["dull"] },
+    { "term": "sharp pain", "type": "phrase", "aliases": ["sharp"] },
+
+    { "term": "chronic pain", "type": "phrase", "aliases": ["for years"] },
+    { "term": "short term pain", "type": "phrase", "aliases": ["short term"] },
+
+    { "term": "move suddenly", "type": "phrase", "aliases": ["move suddenly"] },
+    { "term": "pick up something heavy", "type": "phrase", "aliases": ["pick up", "something heavy"] }
+  ],
+  "scoring": {
+    "match_mode": "wer_normalize",
+    "counting": "presence"
+  }
+}

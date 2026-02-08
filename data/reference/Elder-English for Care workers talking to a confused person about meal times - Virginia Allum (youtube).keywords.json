@@ -1,0 +1,26 @@
+{
+  "domain": "mealtime-orientation",
+  "keywords": [
+    { "term": "breakfast", "type": "token", "aliases": ["breakfast time"] },
+    { "term": "time for breakfast", "type": "phrase", "aliases": ["it's time for breakfast now", "it's breakfast time"] },
+
+    { "term": "lunch", "type": "token", "aliases": ["lunchtime"] },
+    { "term": "time for lunch", "type": "phrase", "aliases": ["it's time for lunch now", "it was lunchtime"] },
+
+    { "term": "8 o'clock", "type": "phrase", "aliases": ["eight o'clock", "8:00", "8 00"] },
+    { "term": "in the morning", "type": "phrase", "aliases": ["morning"] },
+    { "term": "a few minutes after 8", "type": "phrase", "aliases": ["a few minutes after eight"] },
+
+    { "term": "clock", "type": "token", "aliases": ["have a look at the clock"] },
+    { "term": "on the wall", "type": "phrase", "aliases": ["wall"] },
+
+    { "term": "cup of tea", "type": "phrase", "aliases": ["tea"] },
+    { "term": "tea ready", "type": "phrase", "aliases": ["is there any tea ready"] },
+
+    { "term": "sit down", "type": "phrase", "aliases": ["come and sit down now"] }
+  ],
+  "scoring": {
+    "match_mode": "wer_normalize",
+    "counting": "presence"
+  }
+}

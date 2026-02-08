@@ -1,0 +1,86 @@
+{
+  "domain": "healthcare_eldercare",
+  "__generated": true,
+  "__needs_review": false,
+  "hints": {
+    "numeric_mentions": [
+      {
+        "value": "1",
+        "unit": "hour",
+        "key": "1 hour",
+        "count": 1
+      },
+      {
+        "value": "10",
+        "unit": "",
+        "key": "10",
+        "count": 1
+      },
+      {
+        "value": "30",
+        "unit": "",
+        "key": "30",
+        "count": 1
+      }
+    ],
+    "note": "Auto-generated draft. Review carefully and set unknown fields to null. | Facts filled based on reference .txt."
+  },
+  "pain": {
+    "present": null,
+    "severity_0_10": null,
+    "location": []
+  },
+  "symptoms": [
+    {
+      "name": "feet are cold",
+      "present": true,
+      "aliases": [
+        "my feet are cold"
+      ]
+    }
+  ],
+  "medications": [],
+  "vitals": {
+    "blood_pressure": null,
+    "pulse_bpm": null,
+    "spo2_percent": null,
+    "temperature_f": null,
+    "temperature_c": null
+  },
+  "events": [
+    {
+      "name": "ct scan",
+      "occurred": true,
+      "aliases": [
+        "cat scan"
+      ]
+    },
+    "radiology",
+    {
+      "name": "porter",
+      "occurred": true,
+      "aliases": [
+        "porter's",
+        "porters"
+      ]
+    },
+    "gown",
+    {
+      "name": "wheelchair",
+      "occurred": true,
+      "aliases": [
+        "wheel chair"
+      ]
+    },
+    {
+      "name": "iv",
+      "occurred": true,
+      "aliases": [
+        "i v",
+        "i.v.",
+        "intravenous"
+      ]
+    },
+    "slippers"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "domain": "mealtime-assistance",
+  "keywords": [
+    { "term": "lunch", "type": "token", "aliases": ["meal"] },
+    { "term": "hungry", "type": "token", "aliases": ["not hungry"] },
+
+    { "term": "twelve o'clock", "type": "phrase", "aliases": ["lunchtime"] },
+    { "term": "warm drink", "type": "phrase", "aliases": ["drink"] },
+    { "term": "menu", "type": "token", "aliases": ["choose", "choosing"] },
+
+    { "term": "tray", "type": "token", "aliases": ["put the tray"] },
+    { "term": "pillow", "type": "token", "aliases": ["support your back"] },
+    { "term": "comfortable", "type": "token", "aliases": ["are you comfortable"] },
+
+    { "term": "mashed potato", "type": "phrase", "aliases": ["potato"] },
+    { "term": "chicken", "type": "token", "aliases": ["chicken dish"] },
+    { "term": "white sauce", "type": "phrase", "aliases": ["sauce"] },
+    { "term": "ice cream", "type": "phrase", "aliases": ["dessert"] },
+
+    { "term": "napkin", "type": "token", "aliases": ["keep your clothes clean"] },
+    { "term": "too hot", "type": "phrase", "aliases": ["not too hot", "temperature is ok", "it's fine"] },
+    { "term": "choke", "type": "token", "aliases": ["choke on your food"] },
+
+    { "term": "cup of tea", "type": "phrase", "aliases": ["tea"] },
+    { "term": "dash of milk", "type": "phrase", "aliases": ["milk"] },
+    { "term": "no sugar", "type": "phrase", "aliases": ["without sugar"] }
+  ],
+  "scoring": {
+    "match_mode": "wer_normalize",
+    "counting": "presence"
+  }
+}

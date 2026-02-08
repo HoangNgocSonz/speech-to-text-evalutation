@@ -1,0 +1,33 @@
+{
+  "domain": "vital-signs-check",
+  "keywords": [
+    { "term": "blood pressure", "type": "phrase", "aliases": ["bp", "pressure"] },
+    { "term": "pulse", "type": "token", "aliases": ["heart rate"] },
+
+    { "term": "hold out your arm", "type": "phrase", "aliases": ["hold out your arm please", "hold out your arm"] },
+    { "term": "blood pressure cuff", "type": "phrase", "aliases": ["cuff"] },
+    { "term": "wrap the cuff", "type": "phrase", "aliases": ["wrap", "wrap around your arm"] },
+    { "term": "a bit tight", "type": "phrase", "aliases": ["bit tight", "tight"] },
+
+    { "term": "reading", "type": "token", "aliases": ["blood pressure reading"] },
+    { "term": "one fifty over seventy nine", "type": "phrase", "aliases": ["150/79", "150 79", "one fifty over seventy-nine"] },
+    { "term": "a bit high", "type": "phrase", "aliases": ["high"] },
+
+    { "term": "check your pulse", "type": "phrase", "aliases": ["check pulse"] },
+    { "term": "eighty four", "type": "phrase", "aliases": ["84"] },
+    { "term": "a bit fast", "type": "phrase", "aliases": ["fast"] },
+
+    { "term": "usually", "type": "token", "aliases": ["normally"] },
+    { "term": "gone up", "type": "phrase", "aliases": ["gone up", "gone up today"] },
+
+    { "term": "is it serious", "type": "phrase", "aliases": ["serious"] },
+    { "term": "don't worry", "type": "phrase", "aliases": ["dont worry", "don't worry too much"] },
+    { "term": "report it to the nurse", "type": "phrase", "aliases": ["report to the nurse", "tell the nurse"] },
+    { "term": "check it again", "type": "phrase", "aliases": ["check again", "recheck"] },
+    { "term": "in a little while", "type": "phrase", "aliases": ["soon", "in a while"] }
+  ],
+  "scoring": {
+    "match_mode": "wer_normalize",
+    "counting": "presence"
+  }
+}

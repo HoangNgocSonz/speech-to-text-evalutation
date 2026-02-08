@@ -1,0 +1,58 @@
+{
+  "domain": "healthcare_eldercare",
+  "__generated": true,
+  "__needs_review": false,
+  "hints": {
+    "numeric_mentions": [],
+    "note": "Auto-generated draft. Review carefully and set unknown fields to null. | Facts filled based on reference .txt."
+  },
+  "pain": {
+    "present": null,
+    "severity_0_10": null,
+    "location": []
+  },
+  "symptoms": [
+    {
+      "name": "hungry",
+      "present": false
+    }
+  ],
+  "medications": [],
+  "vitals": {
+    "blood_pressure": null,
+    "pulse_bpm": null,
+    "spo2_percent": null,
+    "temperature_f": null,
+    "temperature_c": null
+  },
+  "events": [
+    "lunch",
+    {
+      "name": "twelve o'clock",
+      "occurred": true,
+      "aliases": [
+        "12 o'clock",
+        "12 oclock",
+        "12:00"
+      ]
+    },
+    "mashed potato",
+    "chicken",
+    "ice cream",
+    {
+      "name": "cup of tea",
+      "occurred": true,
+      "aliases": [
+        "tea"
+      ]
+    },
+    {
+      "name": "milk",
+      "occurred": true
+    },
+    {
+      "name": "sugar",
+      "occurred": false
+    }
+  ]
+}

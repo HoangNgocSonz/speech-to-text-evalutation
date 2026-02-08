@@ -1,0 +1,30 @@
+{
+  "domain": "radiology-procedure",
+  "keywords": [
+    { "term": "ct scan", "type": "phrase", "aliases": ["ct", "scan"] },
+    { "term": "radiology", "type": "token", "aliases": [] },
+
+    { "term": "ten thirty", "type": "phrase", "aliases": ["10 30", "10:30"] },
+    { "term": "one hour", "type": "phrase", "aliases": ["an hour", "about an hour"] },
+
+    { "term": "porter", "type": "token", "aliases": ["orderly"] },
+    { "term": "get ready", "type": "phrase", "aliases": ["prepare"] },
+
+    { "term": "hospital gown", "type": "phrase", "aliases": ["gown"] },
+    { "term": "sleeves", "type": "token", "aliases": [] },
+    { "term": "tie it at the back", "type": "phrase", "aliases": ["tie at the back"] },
+
+    { "term": "wheelchair", "type": "token", "aliases": ["chair"] },
+    { "term": "foot plate", "type": "phrase", "aliases": ["footrest"] },
+
+    { "term": "iv", "type": "token", "aliases": ["intravenous"] },
+    { "term": "iv pole", "type": "phrase", "aliases": ["drip stand"] },
+
+    { "term": "slippers", "type": "token", "aliases": ["shoes"] },
+    { "term": "cold feet", "type": "phrase", "aliases": ["feet are cold"] }
+  ],
+  "scoring": {
+    "match_mode": "wer_normalize",
+    "counting": "presence"
+  }
+}

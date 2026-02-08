@@ -1,0 +1,24 @@
+{
+  "name": "stt-evaluation-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start:api": "python ../api_server.py",
+    "dev:all": "concurrently -k -n API,WEB -c auto \"npm run start:api\" \"npm run dev\"",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@radix-ui/react-tooltip": "^1.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "concurrently": "^8.2.2",
+    "vite": "^5.2.0"
+  }
+}

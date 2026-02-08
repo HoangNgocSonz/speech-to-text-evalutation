@@ -1,0 +1,34 @@
+{
+  "domain": "healthcare_eldercare",
+  "__generated": true,
+  "__needs_review": false,
+  "hints": {
+    "numeric_mentions": [],
+    "note": "Auto-generated draft. Review carefully and set unknown fields to null. | Facts filled based on reference .txt."
+  },
+  "pain": {
+    "present": true,
+    "severity_0_10": null,
+    "location": [
+      "lower back"
+    ]
+  },
+  "symptoms": [],
+  "medications": [],
+  "vitals": {
+    "blood_pressure": null,
+    "pulse_bpm": null,
+    "spo2_percent": null,
+    "temperature_f": null,
+    "temperature_c": null
+  },
+  "events": [
+    {
+      "name": "bike accident",
+      "occurred": true,
+      "aliases": [
+        "bicycle accident"
+      ]
+    }
+  ]
+}

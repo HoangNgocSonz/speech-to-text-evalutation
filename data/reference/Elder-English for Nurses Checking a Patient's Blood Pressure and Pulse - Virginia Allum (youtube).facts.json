@@ -1,0 +1,37 @@
+{
+  "domain": "healthcare_eldercare",
+  "__generated": true,
+  "__needs_review": false,
+  "hints": {
+    "numeric_mentions": [
+      {
+        "value": "150/79",
+        "unit": "mmhg",
+        "key": "150/79 mmhg",
+        "count": 1
+      },
+      {
+        "value": "84",
+        "unit": "",
+        "key": "84",
+        "count": 1
+      }
+    ],
+    "note": "Auto-generated draft. Review carefully and set unknown fields to null. | Facts filled based on reference .txt."
+  },
+  "pain": {
+    "present": null,
+    "severity_0_10": null,
+    "location": []
+  },
+  "symptoms": [],
+  "medications": [],
+  "vitals": {
+    "blood_pressure": "150/79",
+    "pulse_bpm": 84,
+    "spo2_percent": null,
+    "temperature_f": null,
+    "temperature_c": null
+  },
+  "events": []
+}

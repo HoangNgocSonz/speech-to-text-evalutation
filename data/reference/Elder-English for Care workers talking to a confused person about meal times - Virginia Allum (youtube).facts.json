@@ -1,0 +1,65 @@
+{
+  "domain": "healthcare_eldercare",
+  "__generated": true,
+  "__needs_review": false,
+  "hints": {
+    "numeric_mentions": [
+      {
+        "value": "8",
+        "unit": "",
+        "key": "8",
+        "count": 3
+      },
+      {
+        "value": "8",
+        "unit": "",
+        "key": "8",
+        "count": 3
+      },
+      {
+        "value": "8",
+        "unit": "",
+        "key": "8",
+        "count": 3
+      }
+    ],
+    "note": "Auto-generated draft. Review carefully and set unknown fields to null. | Facts filled based on reference .txt."
+  },
+  "pain": {
+    "present": null,
+    "severity_0_10": null,
+    "location": []
+  },
+  "symptoms": [],
+  "medications": [],
+  "vitals": {
+    "blood_pressure": null,
+    "pulse_bpm": null,
+    "spo2_percent": null,
+    "temperature_f": null,
+    "temperature_c": null
+  },
+  "events": [
+    "breakfast",
+    {
+      "name": "8 o'clock",
+      "occurred": true,
+      "aliases": [
+        "eight o'clock",
+        "8 oclock",
+        "eight oclock",
+        "8:00",
+        "08:00"
+      ]
+    },
+    "morning",
+    "clock",
+    {
+      "name": "cup of tea",
+      "occurred": true,
+      "aliases": [
+        "tea"
+      ]
+    }
+  ]
+}

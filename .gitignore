@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.npm
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Secrets
+secrets/
+*.pem
+
+# Data (large files, user-specific)
+data/audio/
+data/results/
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+add_noise/
+stt_eval/config/*.json
