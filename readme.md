@@ -174,10 +174,6 @@ After evaluation, results are saved to:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## License
-
-This project is licensed under the MIT License.
-
 ## Acknowledgments
 
 - [JiWER](https://github.com/jitsi/jiwer) for WER calculation
